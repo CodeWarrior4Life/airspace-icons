@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "description": "Lookup index for airspace-icons. Maps ICAO type designators and ADS-B emitter categories to served SVG paths. Consumers prefer specific type matches, fall back to category, then generic.",
+  "icao_types": {
+    "C172": "svg/types/C172.svg",
+    "B738": "svg/types/B738.svg"
+  },
+  "categories": {
+    "A1": "svg/categories/A1.svg",
+    "A3": "svg/categories/A3.svg",
+    "A5": "svg/categories/A5.svg",
+    "A7": "svg/categories/A7.svg"
+  },
+  "generic": {
+    "plane": "svg/categories/A3.svg",
+    "helicopter": "svg/categories/A7.svg"
+  },
+  "coverage_status": "bootstrap — 6 files. Initial focus: ADS-B emitter categories (A1-A7 light/small/large/high-vortex-large/heavy/high-performance/rotorcraft, plus B1-B7), then top-20 high-frequency ICAO types from N. American GA + commercial airspace.",
+  "design_notes": {
+    "viewbox": "32 32",
+    "fill": "currentColor — consumer drives via CSS color or inline color attribute",
+    "rotation": "nose-up at heading=0; consumer applies SVG rotate transform for heading",
+    "stroke": "0.4 width with 40% black opacity for definition against bright basemaps"
+  }
+}

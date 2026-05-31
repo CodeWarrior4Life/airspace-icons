@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    B738 — Boeing 737-800. Narrow-body twin-engine airliner. Per-type tuning
+    (wing sweep angle, engine nacelle position) is a follow-up pass.
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 3
+             C 17 3 17.8 4 17.8 6
+             L 17.8 14
+             L 28 19
+             L 28 21
+             L 17.8 18.5
+             L 17.8 24
+             L 21 27
+             L 21 28
+             L 17 27
+             L 16 28
+             L 15 27
+             L 11 28
+             L 11 27
+             L 14.2 24
+             L 14.2 18.5
+             L 4 21
+             L 4 19
+             L 14.2 14
+             L 14.2 6
+             C 14.2 4 15 3 16 3 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <circle cx="9" cy="17" r="1.4" fill="#000" fill-opacity=".4"/>
+    <circle cx="23" cy="17" r="1.4" fill="#000" fill-opacity=".4"/>
+  </g>
+</svg>

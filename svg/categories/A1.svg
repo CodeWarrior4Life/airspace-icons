@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    Category A1 (Light, &lt; 15,500 lb) — light fixed-wing silhouette.
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <circle cx="16" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="0.8" stroke-opacity=".55"/>
+    <path d="M 16 8
+             C 17 8 17.3 9 17.3 11
+             L 17.3 16
+             L 27 16.5
+             L 27 17.5
+             L 17.3 17.5
+             L 17.3 23
+             L 20 25.5
+             L 20 26.2
+             L 16 25.5
+             L 12 26.2
+             L 12 25.5
+             L 14.7 23
+             L 14.7 17.5
+             L 5 17.5
+             L 5 16.5
+             L 14.7 16
+             L 14.7 11
+             C 14.7 9 15 8 16 8 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+  </g>
+</svg>
