@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    EC35 — Eurocopter / Airbus H135 (light twin-engine helicopter, fenestron
+    tail rotor — depicted as boxed tail tip).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <circle cx="16" cy="13" r="10.8" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="0.8" stroke-opacity=".6"/>
+    <ellipse cx="16" cy="13" rx="3.3" ry="4.8" fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <rect x="15.3" y="16.8" width="1.4" height="9" fill="currentColor"/>
+    <rect x="14" y="25" width="4" height="2.4" rx="0.5" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+    <circle cx="16" cy="13" r="0.9" fill="#fff" fill-opacity=".7"/>
+  </g>
+</svg>

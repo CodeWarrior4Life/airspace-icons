@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    DH8D — Bombardier Dash 8 Q400 (twin-turboprop regional, high-wing, T-tail,
+    long slender fuselage with large props).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 3.5
+             C 17.2 3.5 17.7 4.7 17.7 7
+             L 17.7 13.5
+             L 28.5 16.7
+             L 28.5 17.7
+             L 17.7 17.3
+             L 17.7 24
+             L 20 26.2
+             L 20 26.9
+             L 16 26.1
+             L 12 26.9
+             L 12 26.2
+             L 14.3 24
+             L 14.3 17.3
+             L 3.5 17.7
+             L 3.5 16.7
+             L 14.3 13.5
+             L 14.3 7
+             C 14.3 4.7 14.8 3.5 16 3.5 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <circle cx="8.5" cy="15.5" r="2.2" fill="none" stroke="currentColor" stroke-width="0.6" stroke-opacity=".55"/>
+    <circle cx="23.5" cy="15.5" r="2.2" fill="none" stroke="currentColor" stroke-width="0.6" stroke-opacity=".55"/>
+    <ellipse cx="8.5" cy="15.5" rx="0.9" ry="1.8" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".5"/>
+    <ellipse cx="23.5" cy="15.5" rx="0.9" ry="1.8" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".5"/>
+    <rect x="12.5" y="26.5" width="7" height="0.8" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

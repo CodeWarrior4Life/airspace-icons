@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    PHN3 — Embraer Phenom 300 (light business jet, rear-mounted engines,
+    swept wings with winglets, conventional tail).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 5.5
+             C 16.9 5.5 17.4 6.5 17.4 8.5
+             L 17.4 14.5
+             L 24.5 17.7
+             L 24.5 18.9
+             L 17.4 17.8
+             L 17.4 22.5
+             L 19.1 23.1
+             L 19.1 24
+             L 17.4 23.7
+             L 17.4 25.5
+             L 19.2 27.1
+             L 19.2 27.8
+             L 16 27.1
+             L 12.8 27.8
+             L 12.8 27.1
+             L 14.6 25.5
+             L 14.6 23.7
+             L 12.9 24
+             L 12.9 23.1
+             L 14.6 22.5
+             L 14.6 17.8
+             L 7.5 18.9
+             L 7.5 17.7
+             L 14.6 14.5
+             L 14.6 8.5
+             C 14.6 6.5 15.1 5.5 16 5.5 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+  </g>
+</svg>

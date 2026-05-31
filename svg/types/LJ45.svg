@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    LJ45 — Bombardier Learjet 45 (light business jet, rear-mounted engines,
+    T-tail, small swept wings with tip-tanks/winglets).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 6
+             C 16.9 6 17.4 7 17.4 9
+             L 17.4 14.5
+             L 24 17.7
+             L 24 18.9
+             L 17.4 17.8
+             L 17.4 22.5
+             L 19 23.1
+             L 19 24
+             L 17.4 23.7
+             L 17.4 25.5
+             L 19 27
+             L 19 27.7
+             L 16 27
+             L 13 27.7
+             L 13 27
+             L 14.6 25.5
+             L 14.6 23.7
+             L 13 24
+             L 13 23.1
+             L 14.6 22.5
+             L 14.6 17.8
+             L 8 18.9
+             L 8 17.7
+             L 14.6 14.5
+             L 14.6 9
+             C 14.6 7 15.1 6 16 6 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <ellipse cx="8" cy="18.3" rx="0.7" ry="1.5" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+    <ellipse cx="24" cy="18.3" rx="0.7" ry="1.5" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+    <rect x="11.8" y="26.7" width="8.4" height="0.7" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

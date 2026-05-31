@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    F18 — Boeing F/A-18 Hornet / Super Hornet (twin-engine carrier fighter,
+    twin canted vertical tails, leading-edge extensions).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 3
+             L 17 5
+             L 17 11
+             L 18.5 12.5
+             L 18.5 14
+             L 26 18
+             L 26 19.5
+             L 17.5 18
+             L 17.5 23
+             L 19.8 25.5
+             L 19.8 26.2
+             L 17.5 25.5
+             L 17.5 27
+             L 16 27.5
+             L 14.5 27
+             L 14.5 25.5
+             L 12.2 26.2
+             L 12.2 25.5
+             L 14.5 23
+             L 14.5 18
+             L 6 19.5
+             L 6 18
+             L 13.5 14
+             L 13.5 12.5
+             L 15 11
+             L 15 5
+             L 16 3 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <path d="M 14.5 23.5 L 13 26.5 L 13.5 26.5 L 15 23.7 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+    <path d="M 17.5 23.5 L 19 26.5 L 18.5 26.5 L 17 23.7 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

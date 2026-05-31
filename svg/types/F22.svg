@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    F22 — Lockheed Martin F-22 Raptor (twin-engine air-superiority fighter,
+    twin canted tails, faceted stealth diamond wing planform).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 3
+             L 17.2 5.5
+             L 17.2 11
+             L 19 12.5
+             L 19 14
+             L 27 18.5
+             L 27 20
+             L 17.8 18.2
+             L 17.8 23
+             L 20.5 26
+             L 20.5 26.8
+             L 17.8 25.8
+             L 17.8 27.2
+             L 16 27.8
+             L 14.2 27.2
+             L 14.2 25.8
+             L 11.5 26.8
+             L 11.5 26
+             L 14.2 23
+             L 14.2 18.2
+             L 5 20
+             L 5 18.5
+             L 13 14
+             L 13 12.5
+             L 14.8 11
+             L 14.8 5.5
+             L 16 3 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <path d="M 14.2 23.7 L 12.5 26.8 L 13 26.8 L 14.7 23.9 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+    <path d="M 17.8 23.7 L 19.5 26.8 L 19 26.8 L 17.3 23.9 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

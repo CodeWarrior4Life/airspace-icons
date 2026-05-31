@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    AW139 — Leonardo (AgustaWestland) AW139 (medium twin-engine helicopter,
+    5-blade main rotor, larger fuselage than light singles).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <circle cx="16" cy="13" r="11.5" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="0.8" stroke-opacity=".6"/>
+    <line x1="6" y1="13" x2="26" y2="13" stroke="currentColor" stroke-width="0.5" stroke-opacity=".5"/>
+    <line x1="16" y1="2" x2="16" y2="24" stroke="currentColor" stroke-width="0.5" stroke-opacity=".5"/>
+    <line x1="8" y1="6.5" x2="24" y2="19.5" stroke="currentColor" stroke-width="0.5" stroke-opacity=".5"/>
+    <ellipse cx="16" cy="13" rx="3.7" ry="5.2" fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <rect x="15.3" y="17" width="1.4" height="9.5" fill="currentColor"/>
+    <ellipse cx="16" cy="26.5" rx="2.5" ry="0.9" fill="currentColor" fill-opacity=".75"/>
+    <circle cx="16" cy="13" r="1.1" fill="#fff" fill-opacity=".7"/>
+  </g>
+</svg>

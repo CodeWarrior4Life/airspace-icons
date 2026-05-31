@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    CL35 — Bombardier Challenger 350 (super-mid business jet, rear-mounted
+    engines, T-tail, swept wings with winglets).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 4
+             C 17 4 17.5 5 17.5 7
+             L 17.5 14
+             L 26 17.5
+             L 26 18.8
+             L 17.5 17.7
+             L 17.5 22.5
+             L 19.5 23.1
+             L 19.5 24
+             L 17.5 23.7
+             L 17.5 25.5
+             L 19.6 27.6
+             L 19.6 28.3
+             L 16 27.5
+             L 12.4 28.3
+             L 12.4 27.6
+             L 14.5 25.5
+             L 14.5 23.7
+             L 12.5 24
+             L 12.5 23.1
+             L 14.5 22.5
+             L 14.5 17.7
+             L 6 18.8
+             L 6 17.5
+             L 14.5 14
+             L 14.5 7
+             C 14.5 5 15 4 16 4 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <rect x="11" y="27.4" width="10" height="0.7" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

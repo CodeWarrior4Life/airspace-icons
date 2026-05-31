@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    AS50 — Airbus AS350 Écureuil/AStar (light single-engine helicopter,
+    3-blade main rotor, sleek fuselage).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <circle cx="16" cy="13" r="10.8" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="0.8" stroke-opacity=".6"/>
+    <ellipse cx="16" cy="13" rx="3" ry="4.6" fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <rect x="15.3" y="16.5" width="1.4" height="10" fill="currentColor"/>
+    <ellipse cx="16" cy="26.5" rx="2.3" ry="0.8" fill="currentColor" fill-opacity=".75"/>
+    <circle cx="16" cy="13" r="0.9" fill="#fff" fill-opacity=".7"/>
+  </g>
+</svg>

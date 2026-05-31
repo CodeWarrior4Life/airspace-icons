@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    C68A — Cessna Citation Latitude (mid-size business jet, rear-mounted
+    engines, swept wings, T-tail). Larger cabin than CitationJet line.
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 4.5
+             C 16.9 4.5 17.4 5.5 17.4 7.5
+             L 17.4 14.5
+             L 25.5 17.7
+             L 25.5 18.9
+             L 17.4 17.8
+             L 17.4 22.5
+             L 19.3 23.1
+             L 19.3 24
+             L 17.4 23.7
+             L 17.4 25.5
+             L 19.4 27.4
+             L 19.4 28.1
+             L 16 27.4
+             L 12.6 28.1
+             L 12.6 27.4
+             L 14.6 25.5
+             L 14.6 23.7
+             L 12.7 24
+             L 12.7 23.1
+             L 14.6 22.5
+             L 14.6 17.8
+             L 6.5 18.9
+             L 6.5 17.7
+             L 14.6 14.5
+             L 14.6 7.5
+             C 14.6 5.5 15.1 4.5 16 4.5 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <rect x="11.3" y="27.2" width="9.4" height="0.7" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

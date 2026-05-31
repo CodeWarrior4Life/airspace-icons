@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    GLF6 — Gulfstream G650 (ultra-long-range business jet, rear-mounted
+    engines, swept tail, large oval windows). Apex of biz-jet category.
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 2.5
+             C 17.2 2.5 17.7 3.7 17.7 6
+             L 17.7 14
+             L 27.5 17.7
+             L 27.5 19
+             L 17.7 17.8
+             L 17.7 23.5
+             L 19.8 24.1
+             L 19.8 25
+             L 17.7 24.7
+             L 17.7 26.5
+             L 19.9 28.5
+             L 19.9 29.3
+             L 16 28.5
+             L 12.1 29.3
+             L 12.1 28.5
+             L 14.3 26.5
+             L 14.3 24.7
+             L 12.2 25
+             L 12.2 24.1
+             L 14.3 23.5
+             L 14.3 17.8
+             L 4.5 19
+             L 4.5 17.7
+             L 14.3 14
+             L 14.3 6
+             C 14.3 3.7 14.8 2.5 16 2.5 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <rect x="10.7" y="28.3" width="10.6" height="0.7" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".4"/>
+  </g>
+</svg>

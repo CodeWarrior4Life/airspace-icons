@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    BE36 — Beechcraft Bonanza 36 (light single-engine piston, low-wing, V-tail
+    or straight; modeled with straight tail to distinguish from V35).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 5.5
+             C 17.2 5.5 17.6 6.7 17.6 9
+             L 17.6 14.5
+             L 27.5 17
+             L 27.5 18
+             L 17.6 17.5
+             L 17.6 23
+             L 20 25.6
+             L 20 26.3
+             L 16 25.4
+             L 12 26.3
+             L 12 25.6
+             L 14.4 23
+             L 14.4 17.5
+             L 4.5 18
+             L 4.5 17
+             L 14.4 14.5
+             L 14.4 9
+             C 14.4 6.7 14.8 5.5 16 5.5 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    C402 — Cessna 402 (light twin-engine piston, low-wing, longer fuselage
+    than C310, used for commuter/cargo).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 5
+             C 17.1 5 17.5 6.2 17.5 8.5
+             L 17.5 14
+             L 28 16.7
+             L 28 17.7
+             L 17.5 17.3
+             L 17.5 23.5
+             L 19.6 25.6
+             L 19.6 26.3
+             L 16 25.5
+             L 12.4 26.3
+             L 12.4 25.6
+             L 14.5 23.5
+             L 14.5 17.3
+             L 4 17.7
+             L 4 16.7
+             L 14.5 14
+             L 14.5 8.5
+             C 14.5 6.2 14.9 5 16 5 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <ellipse cx="9" cy="15.8" rx="1.1" ry="2.1" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".5"/>
+    <ellipse cx="23" cy="15.8" rx="1.1" ry="2.1" fill="currentColor" stroke="#000" stroke-width="0.3" stroke-opacity=".5"/>
+  </g>
+</svg>

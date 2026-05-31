@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <metadata>
+    B772 — Boeing 777-200 (wide-body twinjet, very large engines).
+    Source: airspace-icons, GPL-3.0-or-later. Original work.
+  </metadata>
+  <g>
+    <path d="M 16 2
+             C 17.5 2 18.3 3.2 18.3 5.5
+             L 18.3 13
+             L 30 19
+             L 30 21
+             L 18.3 18.5
+             L 18.3 24.5
+             L 22 28
+             L 22 29
+             L 17 28
+             L 16 29.3
+             L 15 28
+             L 10 29
+             L 10 28
+             L 13.7 24.5
+             L 13.7 18.5
+             L 2 21
+             L 2 19
+             L 13.7 13
+             L 13.7 5.5
+             C 13.7 3.2 14.5 2 16 2 Z"
+          fill="currentColor" stroke="#000" stroke-width="0.4" stroke-opacity=".4"/>
+    <ellipse cx="8" cy="17" rx="2" ry="1.7" fill="#000" fill-opacity=".45"/>
+    <ellipse cx="24" cy="17" rx="2" ry="1.7" fill="#000" fill-opacity=".45"/>
+  </g>
+</svg>
